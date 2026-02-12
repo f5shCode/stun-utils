@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "stunutils",
+	"version": "${version}",
+	"name": "Stun Utils",
+	"description": "Mod for Hypixel Skyblock with various features for Kuudra",
+	"authors": [
+		"f5sh"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/stunutils/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.f5sh.stunutils.StunUtils"
+		],
+		"fabric-datagen": [
+			"net.f5sh.stunutils.StunUtilsDataGenerator"
+		],
+		"client": [
+			"net.f5sh.stunutils.StunUtilsClient"
+		]
+	},
+	"mixins": [
+		"stunutils.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.10",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
